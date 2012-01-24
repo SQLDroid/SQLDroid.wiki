@@ -23,4 +23,6 @@ Upload the jars to https://github.com/SQLDroid/SQLDroid/downloads
 * Twitter?
 * Reddit?
 
+Use the README as a template for the announcements.
+
 ### Anything else we should do for a release?
