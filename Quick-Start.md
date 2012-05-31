@@ -49,3 +49,5 @@ The URL to access data on the SDCard is of the form:
 With the Driver and URL the SQLDroid driver can be used like any other JDBC driver. 
 
 On Android, it can be difficult to debug code because it is not always easy to look at the database.  There are a couple of tricks that can help.  The first is to copy the database off the device and use sqlite3 on a desktop platform to look at the file.  Some Android devices also have sqlite3 installed and so you can examine the database directly on the device.   Some information on this can be found at [this page](http://davanum.wordpress.com/2007/12/11/android-how-to-poke-around-the-sqlite3-databases/).
+
+While SQLDroid does not support the complete JDBC interfaces (few JDBC drivers do) it should be complete enough for most applications.  In particular, SQLDroid provide support for BLOBS.  BLOBS are very useful on Android for storing images, particular for applications using the Camera.
