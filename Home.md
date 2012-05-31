@@ -6,4 +6,6 @@ Welcome to the SQLDroid wiki!
 
 [[SQLDroid vs Android Internal JDBC Driver]]
 
+[[SQLDroid on Non-Android Platforms]]
+
 [[Release Process]]
