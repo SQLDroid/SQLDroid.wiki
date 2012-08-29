@@ -1,4 +1,3 @@
-Experimental
 
 A compatibility layer is now available for SQLDroid that uses JNA to access the underlying C interface of SQLite and provide JDBC driver that should run on any platform supported by JNA.
 
