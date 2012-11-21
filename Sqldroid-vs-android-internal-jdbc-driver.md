@@ -8,3 +8,5 @@ The internal JDBC driver in Android bypasses the locking mechanisms present in t
 
 * SQLDroid supports BLOB  
 Actually, it's probably the only SQLite JDBC Driver that does.
+
+A longer discussion on the internal driver vs SqlDroid can be found [here](https://groups.google.com/forum/?fromgroups=#!topic/android-developers/zz3qlNL2JDw).
