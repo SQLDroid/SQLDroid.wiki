@@ -1,6 +1,6 @@
 **Quick Start Guide**
 
-SQLDroid is a JDBC driver for the SQLite database on Android.  The driver is built entirely around publish Andorid APIs and so, unlike the "hidden" JDBC driver that is part of Android, SQLDroid should support all future Android platforms.
+SQLDroid is a JDBC driver for the SQLite database on Android.  The driver is built entirely around publish Android APIs and so, unlike the "hidden" JDBC driver that is part of Android, SQLDroid should support all future Android platforms.
 
 This page assumes that you have some familiarity with using JDBC, the API to access SQL Databases from within Java.  If you are not familiar with JDBC, please study a good JDBC tutorial before attempting to use SQLDroid on Android, for example the [Oracle JDBC Basics](http://docs.oracle.com/javase/tutorial/jdbc/basics/).
 
