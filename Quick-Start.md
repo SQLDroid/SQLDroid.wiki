@@ -24,7 +24,7 @@ _databasefile_ refers to a file on the Android file system.  SQLDroid will alway
 
 The easiest place to put this file is in the package that contains your app.  So if you are creating an addressbook  Android app in "com.example.myandroid" then your url might be:
 
-`"jdbc:sqldroid:data/data/com.example.myandroid/addressbook.db"`
+`"jdbc:sqldroid:/data/data/com.example.myandroid/addressbook.db"`
 
 you are free to choose any file name as long as the path has read/write/create permissions.
 
